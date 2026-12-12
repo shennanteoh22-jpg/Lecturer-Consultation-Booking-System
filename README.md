@@ -120,4 +120,3 @@ The MySQL database connection must be configured in the local `.env` file before
 - Database migrations are provided for database structure setup.
 - Environment-specific configuration is maintained in `.env`.
 - `.env.example` provides the environment configuration template.
-- Private credentials, passwords, and API tokens should not be committed to the repository.
