@@ -39,14 +39,15 @@ class AvailabilityApiAdapter implements AvailabilityProviderInterface
         $status = $slot['status'] ?? null;
         $isAvailable = $status === 'available';
 
-        return [
-            'slot_id'      => $slot['id'] ?? null,
-            'lecturer_id'  => $slot['lecturer_id'] ?? null,
-            'date'         => $slot['consultation_date'] ?? null,
-            'time'         => $timeRange,
-            'venue'        => $slot['location'] ?? null,
-            'is_available' => $isAvailable,
-        ];
+       return [
+    'slot_id'      => $slot['id'] ?? null,
+    'lecturer_id'  => $slot['lecturer_id'] ?? null,
+    'lecturer_name' => $slot['lecturer']['name'] ?? 'Unknown Lecturer',
+    'date'         => $slot['consultation_date'] ?? null,
+    'time'         => $timeRange,
+    'venue'        => $slot['location'] ?? null,
+    'is_available' => $isAvailable,
+];
     }
 
     private function formatTime(string $time): string

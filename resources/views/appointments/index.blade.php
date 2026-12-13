@@ -143,7 +143,7 @@
 
                             <tr>
                                 <th>Slot ID</th>
-                                <th>Lecturer ID</th>
+                                <th>Lecturer Name</th>
                                 <th>Consultation Date</th>
                                 <th>Time</th>
                                 <th>Location</th>
@@ -164,7 +164,7 @@
                                     </td>
 
                                     <td>
-                                        {{ $slot['lecturer_id'] }}
+                                        {{ $slot['lecturer_name'] }}
                                     </td>
 
                                     <td>

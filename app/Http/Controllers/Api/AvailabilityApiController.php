@@ -21,7 +21,8 @@ $now = now();
 $today = $now->toDateString();
 $currentTime = $now->format('H:i:s');
 
-$records = AvailabilitySlot::where('status', 'available')
+$records = AvailabilitySlot::with('lecturer:id,name')
+    ->where('status', 'available')
     ->where(function ($query) use ($today, $currentTime) {
         $query->whereDate('consultation_date', '>', $today)
             ->orWhere(function ($query) use ($today, $currentTime) {
